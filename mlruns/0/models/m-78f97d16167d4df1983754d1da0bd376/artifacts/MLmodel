@@ -1,0 +1,23 @@
+artifact_path: /Users/naishatyagi/Downloads/day2_mlops/mlruns/0/models/m-78f97d16167d4df1983754d1da0bd376/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.5
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.0
+    skops_trusted_types: null
+mlflow_version: 3.13.0
+model_id: m-78f97d16167d4df1983754d1da0bd376
+model_size_bytes: 163323
+model_uuid: m-78f97d16167d4df1983754d1da0bd376
+prompts: null
+run_id: c0854bbe055744b9a582d2c9157e6971
+utc_time_created: '2026-06-03 10:22:32.898087'
